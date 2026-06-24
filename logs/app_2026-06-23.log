@@ -1,0 +1,13 @@
+2026-06-23 03:07:01.266 | INFO     | service.analyzer:analyze_price:16 - 开始分析商品: iphone 17 pro max
+2026-06-23 03:07:06.826 | ERROR    | service.analyzer:analyze_price:33 - 分析失败: 'NoneType' object is not subscriptable
+2026-06-23 03:08:42.096 | INFO     | service.analyzer:analyze_price:16 - 开始分析商品: iphone 17 pro max
+2026-06-23 03:08:43.237 | ERROR    | service.analyzer:analyze_price:33 - 分析失败: Error code: 404
+2026-06-23 03:09:42.878 | INFO     | service.analyzer:analyze_price:16 - 开始分析商品: iphone 17 pro max
+2026-06-23 03:09:47.626 | ERROR    | service.analyzer:analyze_price:33 - 分析失败: 'NoneType' object is not subscriptable
+2026-06-23 03:13:45.459 | INFO     | service.analyzer:analyze_price:16 - 开始分析商品: iphone 17 pro max
+2026-06-23 03:13:50.668 | ERROR    | service.analyzer:analyze_price:34 - 分析失败: 'NoneType' object is not subscriptable
+2026-06-23 03:15:52.191 | ERROR    | service.analyzer:analyze_price:34 - 分析失败: 'utf-8' codec can't encode characters in position 61-62: surrogates not allowed
+2026-06-23 03:16:25.062 | INFO     | service.analyzer:analyze_price:16 - 开始分析商品: iphone 17 pro max
+2026-06-23 03:16:32.144 | INFO     | service.analyzer:analyze_price:30 - 分析完成: iphone 17 pro max
+2026-06-23 03:56:36.440 | INFO     | service.analyzer:analyze_price:16 - 开始分析商品: 东方树叶900ml
+2026-06-23 03:56:42.804 | INFO     | service.analyzer:analyze_price:30 - 分析完成: 东方树叶900ml

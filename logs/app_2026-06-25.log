@@ -1,0 +1,2 @@
+2026-06-25 00:52:08.770 | INFO     | service.analyzer:analyze_price:16 - 开始分析商品: iphone 17pro max
+2026-06-25 00:52:15.395 | INFO     | service.analyzer:analyze_price:28 - 分析完成: iphone 17pro max
